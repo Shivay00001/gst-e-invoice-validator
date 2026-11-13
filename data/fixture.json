@@ -1,0 +1,1 @@
+{"invoice_json": {"irn": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "supplier_gstin": "27ABCDE1234F1Z5", "buyer_gstin": "URP", "invoice_no": "INV-1", "invoice_date": "2026-11-05", "supply_type": "intra", "items": [{"hsn": "9983", "taxable": 100000}], "taxable_value": 100000, "cgst": 9000, "sgst": 9000, "igst": 0, "total_value": 118000}}
