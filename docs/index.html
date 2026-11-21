@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gst-e-invoice-validator — VisionQuantech</title>
+<meta name="description" content="GST tool — VisionQuantech free AI apps (U-STACK)">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #ffffff; color: #1f2937; line-height: 1.6; }
+  header { background: #0d1b3e; color: #fff; padding: 28px 20px; }
+  header .brand { color: #7aa5ff; font-weight: 700; text-decoration: none; }
+  header h1 { margin: 8px 0 4px; font-size: 1.9rem; }
+  header p { margin: 0; color: #bfd3e0; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 40px; }
+  h2 { color: #0d1b3e; margin-top: 28px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  code { background: #f2f5f7; padding: 2px 6px; border-radius: 4px; font-size: .92em; }
+  pre { background: #0d1b3e; color: #e8f0fe; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  .btn { display: inline-block; background: #2b5ce6; color: #fff; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 6px 8px 6px 0; }
+  .btn.ghost { background: #fff; color: #2b5ce6; border: 2px solid #2b5ce6; }
+  footer { border-top: 1px solid #d9dee3; padding: 20px; text-align: center; color: #5b6b7c; font-size: .92rem; }
+  footer a { color: #2b5ce6; font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="https://visionquantech.com">VisionQuantech</a>
+  <h1>gst-e-invoice-validator</h1>
+  <p>GST tool — VisionQuantech free AI apps (U-STACK)</p>
+</header>
+<main>
+    <p class="about">Validates e-invoice JSON/IRN inputs offline: IRN format 64-char hex, GSTIN patterns, HSN, mandatory fields, tax split CGST+SGST = intra-state, IGST = inter-state, total = taxable + tax. Notes the e-invoicing turnover threshold mandatory at aggregate turnover &gt;= Rs 5 Cr. No API calls — pure offline validation, clearly labelled.</p>
+    <h2>What it does</h2>
+    <ul>
+        <li>E-invoicing mandatory above Rs 5 Cr aggregate turnover Notification 10/2023-Central Tax, w.e.f. 1 Aug 2023; optional below.</li>
+        <li>IRN: 64-character hexadecimal hash from the IRP.</li>
+        <li>GSTIN: 15-char pattern 2-digit state code + PAN-based + entity + Z + check char; buyer may be &#x27;URP&#x27;.</li>
+        <li>HSN: 4, 6 or 8 digits. Intra-state: CGST + SGST, IGST zero, CGST = SGST. Inter-state: IGST only.</li>
+        <li>Total = taxable + tax tolerance Rs 0.50.</li>
+        <li>Offline only: a pass does not prove the IRN exists on the IRP.</li>
+    </ul>
+    <h2>Get started</h2>
+    <pre><code>git clone https://github.com/Shivay00001/gst-e-invoice-validator.git</code></pre>
+    <p>
+      <a class="btn" href="https://github.com/Shivay00001/gst-e-invoice-validator">View on GitHub</a>
+      <a class="btn ghost" href="https://visionquantech.com">VisionQuantech</a>
+    </p>
+</main>
+<footer>
+  Built by <a href="https://visionquantech.com">VisionQuantech</a> — AI agents, apps &amp; tools for small businesses.
+</footer>
+</body>
+</html>
