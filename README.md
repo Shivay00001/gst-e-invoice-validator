@@ -1,5 +1,7 @@
 # GST E-Invoice Validator
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Validates e-invoice JSON/IRN inputs offline: IRN format (64-char hex), GSTIN patterns, HSN, mandatory fields, tax split (CGST+SGST = intra-state, IGST = inter-state), total = taxable + tax. Notes the e-invoicing turnover threshold (mandatory at aggregate turnover >= Rs 5 Cr). No API calls — pure offline validation, clearly labelled.
 
 ## Run
